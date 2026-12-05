@@ -1,9 +1,16 @@
 # Deepfake Detector
-https://huggingface.co/spaces/knmrfr/deepfake-detector-demo?logs=build
 
-Note: This will only work for GAN-based and Stable-Diffusion deepfakes so it won't work on things that are fully AI generated
+[Open the live demo on Hugging Face](https://huggingface.co/spaces/knmrfr/deepfake-detector-demo)
 
 An image-based deepfake detection web app that classifies face images as **Real** or **Deepfake** using a two-branch fusion model: a DoRA-fine-tuned CLIP ViT-L/14 backbone (spatial features) combined with a lightweight CNN over the 2D FFT magnitude spectrum (frequency artifacts). A Flask backend serves predictions; a React/Vite frontend provides the UI.
+
+## Try it
+
+1. If the Hugging Face Space is sleeping, click **Restart Space** if prompted, then wait for the app to load.
+2. Test a known AI-generated portrait from [This Person Does Not Exist](https://thispersonnotexist.org/).
+3. Compare it with a real portrait you own or have permission to use.
+
+The demo is an experiment: it can misclassify images, and its scores are not proof that a photo is authentic or AI-generated.
 
 ## Images
 <img width="1512" height="857" alt="image" src="https://github.com/user-attachments/assets/9d42a6aa-5242-41f9-ab88-6c8be1085c31" />
